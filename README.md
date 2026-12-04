@@ -36,7 +36,7 @@
 
 <sub>━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━</sub>
 
-**🏰 BUILDER · ⚡ STRATEGIST · 🐉 DREAMER**
+**🏰 BUILDER · ⚡ STRATEGIST**
 
 <sub>━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━</sub>
 
